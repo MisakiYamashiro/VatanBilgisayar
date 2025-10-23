@@ -1,0 +1,446 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Poppins;
+}
+
+.tasiyici {
+    width: 1336px;
+    margin: auto;
+}
+
+.menuTasiyici {
+    text-align: center;
+}
+
+    .menuTasiyici a {
+        text-decoration: none;
+        padding: 3px 7px;
+        font-size: 9pt;
+        color: dimgray;
+    }
+
+        .menuTasiyici a:hover {
+            color: #003BA7;
+        }
+
+.menuAktif {
+    color: #003BA7 !important;
+}
+
+.logo {
+    height: 42px;
+    padding-left: 100px;
+}
+
+.header {
+    padding: 20px;
+}
+
+.kolon {
+    width: 421px;
+    float: left;
+}
+
+.aramacibik {
+    padding: 15px;
+    width: 376px;
+    border-radius: 30px;
+    border: none;
+    background-color: #f6f6f6;
+    float: left;
+}
+
+.arabuton {
+    margin-left: -40px;
+    padding-top: 12px;
+    float: left;
+}
+
+    .arabuton img {
+        width: 18px;
+    }
+
+.girisButon {
+    background-color: #f5f5f5;
+    padding: 10px 40px;
+    border-radius: 30px;
+    color: dimgray;
+    font-weight: 550;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hizala {
+    text-align: right;
+    padding-top: 10px;
+}
+
+.ayrac {
+    border-top: 1px solid silver;
+    border-bottom: 1px solid silver;
+}
+
+.anamenu {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12pt;
+}
+
+    .anamenu a {
+        font-family: Calibri !important;
+        color: dimgray;
+        text-decoration: none;
+        font-weight: 900;
+        padding: 10px 0;
+        border-top: 2px solid white;
+    }
+
+        .anamenu a:hover {
+            border-top: 2px solid #003BA7;
+            color: #003BA7;
+        }
+
+.ayrac2 {
+    border-bottom: 1px solid silver;
+}
+
+.iphone13 {
+    float: left;
+    font-family: Arial !important;
+    display: flex;
+    justify-content: space-between;
+}
+
+    .iphone13 a {
+        text-decoration: none;
+        color: #919191;
+        font-size: 10pt;
+        font-weight: 700;
+        margin-right: 30px;
+        margin-top: 10px;
+    }
+
+        .iphone13 a:hover {
+            border-bottom: 1px solid black;
+        }
+
+.tasiyiciimg {
+    width: 640px;
+    height: 680px;
+    display: flex;
+    justify-content: left;
+    float: left;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: flex-start;
+}
+
+    .tasiyiciimg img {
+        width: 380px;
+        height: 380px;
+        margin-left: 70px;
+        margin-top: 100px;
+    }
+
+.tasiyiciBilgi {
+    width: 680px;
+    height: 680px;
+    background-color: #f5f5f5;
+    float: right;
+}
+
+.serino-skor {
+    width: 590px;
+    height: 23px;
+    font-size: 14px !important;
+}
+
+.serino {
+    font-size: 10pt;
+    display: flex;
+    justify-content: left;
+    float: left;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+    .serino a {
+        text-decoration: none;
+        color: dimgray;
+    }
+
+.skor {
+    float: right;
+    margin-top: 25px;
+}
+
+    .skor span {
+        font-family: Calibri !important;
+        font-size: 10pt;
+        color: gray;
+    }
+
+.telefon-isim {
+    width: 590px;
+    height: 23px;
+    font-size: 18px !important;
+}
+
+.telisimspan {
+    font-size: 18px;
+    display: flex;
+    justify-content: left;
+    float: left;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.kutuicerikkulaklik {
+    width: 360px;
+    height: 20px;
+}
+
+    .kutuicerikkulaklik span {
+        font-size: 10pt;
+        font-family: Calibri !important;
+        border: 1px solid #f5f5f5;
+        display: flex;
+        justify-content: center;
+        margin-left: 10px;
+    }
+
+.mavifiyat {
+    color: #003177;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+    display: flex;
+    justify-content: left;
+    line-height: 1;
+    margin-top: 25px;
+    margin-left: 30px;
+}
+
+.fiyatTL {
+    color: #003177;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+.kargobedava {
+    margin-left: 30px;
+    font-size: 10pt;
+}
+
+.dahilihafizatext {
+    font-size: 12pt;
+    font-family: Calibri !important;
+    margin-left: 30px;
+    margin-top: 5px;
+    font-weight:500;
+}
+
+.kutuhafiza {
+    float: left;
+    border: 2px solid gray;
+    width: 60px;
+    height: 32px;
+    text-align: center;
+    padding-top: 5px;
+    border-radius: 15%;
+    margin: 15px 5px;
+    margin-left: 10px;
+    font-size: 14px;
+    color: dimgray;
+    font-family: Arial !important;
+    font-weight: 400;
+}
+
+    .kutuhafiza:hover {
+        background-color: white;
+        border: 2px solid darkblue;
+        color: black;
+        cursor: pointer;
+    }
+.kutuhafiza div {
+    padding-top: 5px;
+}
+.dahilihafizatext a {
+    text-decoration:none;
+    color:black;
+}
+.dahilihafizatext {
+    margin-top:10px;
+}
+
+.renktext {
+    font-size: 12pt;
+    font-weight: 500;
+    font-family: Calibri !important;
+    margin-left: 30px;
+    margin-top: 5px;
+    clear: both;
+    color: black;
+    text-decoration: none;
+}
+.renktext a {
+    text-decoration:none;
+    color: black;
+}
+
+.kuturenk {
+    float: left;
+    border: 2px solid gray;
+    width: 60px;
+    height: 32px;
+    text-align: center;
+    padding-top: 5px;
+    border-radius: 15%;
+    margin: 15px 5px;
+    margin-left: 10px;
+    font-size: 14px;
+    color: dimgray;
+    font-family: Arial !important;
+    font-weight: 400;
+}
+
+.kuturenk:hover {
+    background-color: white;
+    border: 2px solid darkblue;
+    color: black;
+    cursor: pointer;
+}
+
+    .kuturenk div {
+        padding-top: 5px;
+    }
+
+.sepeteEkleButon {
+    display: flex; 
+    align-items: center;
+    justify-content: center; 
+    gap: 10px; 
+    border: 1px solid #003177;
+    border-radius: 30px;
+    background-color: #003177;
+    width: 373px;
+    height: 60px;
+    margin-top: 20px;
+    margin-left: 23px;
+    float:left;
+}
+
+    .sepeteEkleButon span {
+        font-weight: 460;
+        font-size: 18pt;
+        color: white;
+    }
+
+    .sepeteEkleButon img {
+        width: 29px;
+        height: 29px;
+    }
+    .sepeteEkleButon:hover {
+        cursor: pointer;
+    }
+
+.kutuUclu {
+    width: 80px;
+    height: 60px;
+    border: 1px solid #b5b4b4;
+    border-radius: 9px;
+    font-size: 12px;
+    cursor: pointer;
+    float: left;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+.kutuUclu img {
+    width: 20px;
+    height: 20px;
+    margin-left:30px;
+    margin-top:6px;
+    
+}
+    .kutuUclu span {
+        text-align: center;
+        margin-left: 20px;
+        font-size:12px;
+    }
+.kucukyazilar {
+    float: left;
+    text-align: left;
+    font-family: Roboto,Arial,sans-serif;
+    font-weight: 400;
+    
+}
+    .kucukyazilar img {
+        width: 15px;
+        height: 15px;
+        
+    }
+    .kucukyazilar b {
+        font-size: 8pt;
+        margin-right: 8px;
+    }
+
+
+.applegarantili img {
+    width: 30px;
+    height: 38px;
+}
+.applegarantili b {
+    font-family: Roboto,Arial,sans-serif;
+    font-weight: 400;
+    margin-left: 15px;
+    padding-bottom: 20px;
+}
+.iphonekutular {
+    border: 1px solid silver;
+    width: 53px;
+    height: 53px;
+    float: left;
+    margin-right: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-sizing: border-box;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    padding: 0;
+    margin-top:15px;
+}
+
+
+.iphonekutularresim {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+
+
+}
+
+    .iphonekutularresim img {
+        display: block; 
+        margin: 0;
+        padding: 0;
+        width: auto;
+        height: auto;
+        max-width: 90%; 
+        max-height: 90%;
+        object-fit: contain;
+    }
+    .iphonekutularresim:hover {
+        cursor: pointer;
+        border:2px solid black;
+    }

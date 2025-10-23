@@ -1,0 +1,125 @@
+﻿*{margin:0;padding:0;}
+body {
+    font-family:Poppins;
+}
+.tasiyici {
+    width: 1336px;
+    margin: auto;
+}
+.menuTasiyici {
+    text-align:center;
+}
+.menuTasiyici a {
+    text-decoration:none;
+    padding:3px 7px;
+    font-size:9pt;
+    color:dimgray;
+ }
+.menuTasiyici a:hover {
+    color: #003BA7;
+}
+.menuAktif {
+    color: #003BA7 !important;
+}
+.logo {
+    height: 42px;
+    padding-left:100px;
+}
+.header {
+    padding:20px;
+}
+.kolon {
+    width:421px;
+    float:left;
+}
+.aramacibik {
+    padding:15px;
+    width:376px;
+    border-radius:30px;
+    border:none;
+    background-color:#f6f6f6;
+    float:left;
+}
+.arabuton {
+    margin-left: -40px;
+    padding-top: 12px;
+    float: left;
+}
+.arabuton img{
+    width:18px;
+}
+.girisButon {
+    background-color:#f5f5f5;
+    padding:10px 40px;
+    border-radius:30px;
+    color:dimgray;
+    font-weight:550;
+    text-decoration:none;
+    margin: 10px;
+}
+.hizala {
+    text-align: right;
+    padding-top:10px;
+}
+.ayrac {
+    border-top:1px solid silver;
+    border-bottom:1px solid silver;
+}
+.anamenu {
+   
+    display:flex;
+    justify-content:space-between;
+    
+    font-size:12pt;
+} 
+.anamenu a {
+    font-family:Calibri !important;
+    color:dimgray;
+    text-decoration:none;
+    font-weight:900;
+    padding:10px 0;
+    border-top:2px solid white;
+}
+    .anamenu a:hover {
+        border-top: 2px solid #003BA7;
+        color: #003BA7;
+    }
+.urun {
+    border: 1px solid silver;
+    padding: 30px 20px;
+    margin-right:30px;
+    width: 260px;
+    height: 260px;
+    float: left;
+    margin-bottom:30px;
+}
+    .urun img {
+        width: 190px;
+        height: 190px;
+        display: flex;
+        justify-content: center;
+        margin-left:34px;
+    }
+    .urun p {
+        font-family: Calibri !important;
+        font-size: 10pt;
+        text-align:center;
+    }
+.fiyat p {
+    color: #003177;
+    font-family: Calibri !important;
+    font-size: 20pt;
+    font-weight: 700;
+    text-align:left;
+    margin-top:5px;
+}
+.fiyat {
+    margin-bottom:300px;
+}
+.urunbosluk {
+    padding-left:10px;
+}
+
+
+
+
